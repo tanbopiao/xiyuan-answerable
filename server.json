@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/xiyuan-answerable",
+  "title": "Xiyuan Answerable",
+  "description": "洗冤·法证可答性MCP：六问勘验（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报gap不推断",
+  "repository": {
+    "url": "https://github.com/tanbopiao/xiyuan-answerable",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "xiyuan-answerable",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xiyuan-answerable"
+version = "0.1.0"
+description = "洗冤·法证可答性：六问勘验契约（溯源/权限/裁决/完整/重放/反馈），证据内容寻址，缺证报 gap 不推断"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["mcp", "forensic", "answerability", "audit", "evidence"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Security",
+]
+dependencies = [
+    "mcp>=1.0,<2",
+]
+
+[project.scripts]
+xiyuan-mcp-server = "xiyuan_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["xiyuan_mcp_server"]
+packages = ["xiyuan_forensic"]
