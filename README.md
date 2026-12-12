@@ -2,6 +2,7 @@
 
 # 洗冤 · 法证可答性 xiyuan-answerable
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 法证可答性契约标准库：六问勘验（溯源 / 权限 / 裁决 / 完整 / 重放 / 反馈），证据内容寻址登记，缺证据即报 gap，绝不推断。纯 Python 标准库，零依赖。
 
 洗冤集录之道：检验得实，据证定谳，疑者不臆断。审计同理——回答「这件事能否被证明」之前，先勘六问；任何一问缺证据，结论就是「不可答」，而不是编一个说得过去的故事。
@@ -70,3 +71,15 @@ MIT
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is xiyuan-answerable?**
+洗冤 · 法证可答性 xiyuan-answerable (xiyuan-answerable) — 法证可答性契约标准库：六问勘验（溯源 / 权限 / 裁决 / 完整 / 重放 / 反馈），证据内容寻址登记，缺证据即报 gap，绝不推断。纯 Python 标准库，零依赖。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
