@@ -2,6 +2,8 @@
 
 # 洗冤 · 法证可答性 xiyuan-answerable
 
+[![治理工具链](https://img.shields.io/badge/%E6%B2%BB%E7%90%86%E5%B7%A5%E5%85%B7%E9%93%BE-%E5%8D%81%E4%BA%8C%E4%BB%93%E4%B8%BB%E9%93%BE-blue)](https://www.huodouai.com/whitepaper/governance-toolchain-20261230.html)
+
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 法证可答性契约标准库：六问勘验（溯源 / 权限 / 裁决 / 完整 / 重放 / 反馈），证据内容寻址登记，缺证据即报 gap，绝不推断。纯 Python 标准库，零依赖。
 
